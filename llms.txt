@@ -1,0 +1,19 @@
+# zeeso (@zeesooho)
+
+> Software developer building web applications, mobile apps, and practical developer tools.
+
+## Core Stack
+- Frontend: TypeScript, JavaScript, React, Next.js
+- Backend: NestJS, Node.js, Java
+- Mobile: Android, Kotlin, Flutter
+
+## Approach
+- Prefers verifying ideas through working implementations and interactive examples rather than theory alone.
+- Uses AI coding agents alongside core engineering workflows to explore design systems, local-first tools, and interactive web experiences.
+
+## Links
+- GitHub: https://github.com/zeesooho
+- Blog & Interactive Archive: https://blog.zeeso.name (RSS: https://blog.zeeso.name/rss.xml, llms.txt: https://blog.zeeso.name/llms.txt)
+- Design Index: https://design.zeeso.name
+- Contact: https://blog.zeeso.name/contact
+- Instagram: https://www.instagram.com/zeesooho/
