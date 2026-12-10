@@ -12,9 +12,10 @@
   <rect x="0.75" y="0.75" width="838.5" height="308.5" rx="14" fill="#FAF8F5" stroke="#E2DDD4" stroke-width="1.5"/>
   <rect x="1" y="1" width="838" height="308" rx="14" fill="url(#grid-light)"/>
 
-  <!-- Left: Optically Aligned Favicon Badge + Handle -->
+  <!-- Left: Optically Aligned Favicon Badge (Z dead-centered, dot beside it) + Handle -->
   <rect x="38" y="56" width="32" height="32" rx="8" fill="#F2EFE9" stroke="#DDD7CD" stroke-width="1.2"/>
-  <text x="54.5" y="76.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#0E0D0C">Z<tspan fill="#D63B26">.</tspan></text>
+  <text x="54" y="76.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0E0D0C">Z</text>
+  <circle cx="61.2" cy="75.4" r="1.45" fill="#D63B26"/>
   <text x="82" y="76.2" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#736E66">@zeesooho</text>
 
   <!-- Wordmark -->
